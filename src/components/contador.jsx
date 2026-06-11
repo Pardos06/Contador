@@ -36,7 +36,7 @@ function Contador () {
                 <h3>Contador</h3>
                 <button onClick={incrementar}>Incrementar</button>
                 <button onClick={decrementar}>Decrementar</button>
-                <button onClick={resetear}>Resetear</button>
+                <button onClick={resetear}>Resetear contador</button>
                 <p>Valor: {count}</p>
             </div>
         </div>
